@@ -1,4 +1,4 @@
-LEARNING FUNCTIONS, LOOPS AND CONDITIONALS.
+# LEARNING FUNCTIONS, LOOPS AND CONDITIONALS.
 
 I’ll be using a project – Command Line Task Manager for learning loops ad conditionals.
 
